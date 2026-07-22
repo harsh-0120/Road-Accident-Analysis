@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/banner.png" alt="Indian Road Accident Analysis Banner">
+</p>
+
 # 🚦 Indian Road Accident Analysis using Python
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
